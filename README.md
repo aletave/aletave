@@ -1,23 +1,79 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Ciao,%20sono%20Alessandro&fontColor=ffffff&fontSize=42&animation=fadeIn&fontAlignY=38" width="100%" />
 
-🛠 Tech Stack
+<div align="center">
 
-- 📱 Mobile: Kotlin, Jetpack Compose
-- 💻 Web: Next.js 16, React, TypeScript, Tailwind CSS
-- ⚙️ Backend & DB: Supabase, PostgreSQL, Keycloak
-- 📐 Architettura: MVVM, Clean Architecture, REST API, Pattern GoF
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=520&lines=Sviluppatore+Web+%26+Android;Next.js+%C2%B7+React+%C2%B7+Supabase;Kotlin+%C2%B7+Jetpack+Compose" />
 
-🚀 Progetti in Evidenza
+</div>
 
-📱 TripFlow-Android | Progetto Universitario (Enterprise Applications)
+## 🛠 Tech Stack
 
-App Android multi-modulo sviluppata in team per l'università. Ho avuto l'ownership del modulo "feature-auth": ho integrato Keycloak (OAuth2) per gestire i flussi di login/registrazione e sviluppato la UI nativa in Kotlin con Jetpack Compose, seguendo il pattern MVVM.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,nextjs,react,ts,tailwind,vite,supabase,postgres,vercel,git&perline=11" />
+</p>
 
-🚗 Locridea Transfer (B2B) | In Produzione
+<p align="center">
+  <b>Architettura:</b> MVVM · Clean Architecture · REST API · Pattern GoF · Keycloak (OAuth2)
+</p>
 
-Gestionale web completo sviluppato da zero per un'azienda NCC (ncc.locridea.it).
+## 🚀 Progetti in Evidenza
 
-Stack: Next.js 16 (Server Actions) e Supabase (PostgreSQL). Integra un wizard per le prenotazioni con Google Maps API, sincronizzazione con Google Calendar e notifiche WhatsApp.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🤖 BuroBot | Hackathon Project
+### 💪 CalaFit
+<sub>In Produzione · Sviluppato in team</sub>
 
-Assistente conversazionale sviluppato durante l'AI Week di Develhope. Scritto in Next.js e TypeScript, utilizza le API di Gemini per analizzare e semplificare documenti PDF burocratici.
+App per chi si allena e per le palestre ([calafit.it](https://calafit.it)). PWA installabile sul telefono con tre tipi di account: utenti, palestre con il loro staff e admin. Schede e allenamento live con progressione automatica dei carichi, diario alimentare con scanner del codice a barre, community, pannello per le palestre con pagina pubblica e prenotazione della prova gratuita.
+
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_4-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 Locridea Transfer (B2B)
+<sub>In Produzione</sub>
+
+Gestionale web completo sviluppato da zero per un'azienda NCC ([ncc.locridea.it](https://ncc.locridea.it)). Wizard per le prenotazioni con Google Maps API, sincronizzazione con Google Calendar e notifiche WhatsApp.
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 TripFlow-Android
+<sub>Progetto Universitario · Enterprise Applications</sub>
+
+App Android multi-modulo sviluppata in team. Ho avuto l'ownership del modulo `feature-auth`: integrazione di Keycloak (OAuth2) per login e registrazione e UI nativa in Jetpack Compose con pattern MVVM.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 BuroBot
+<sub>Hackathon · AI Week di Develhope</sub>
+
+Assistente conversazionale che usa le API di Gemini per analizzare e semplificare documenti PDF burocratici.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" />
