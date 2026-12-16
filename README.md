@@ -76,4 +76,23 @@ Assistente conversazionale che usa le API di Gemini per analizzare e semplificar
 </tr>
 </table>
 
+## 📊 Statistiche GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aletave&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&locale=it" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aletave&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&locale=it" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aletave&theme=tokyonight&hide_border=true&background=0d1117&locale=it" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aletave/aletave/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aletave/aletave/output/github-snake.svg" />
+    <img alt="Serpente che mangia i contributi" src="https://raw.githubusercontent.com/aletave/aletave/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" />
